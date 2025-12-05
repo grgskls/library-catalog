@@ -45,11 +45,11 @@ npm install
    APP_URL=http://localhost
 
    DB_CONNECTION=myqsl
-   #DB_HOST=127.0.0.1
-   #DB_PORT=3306
-   #DB_DATABASE=library_catalog
-   #DB_USERNAME=root
-   #DB_PASSWORD=
+   DB_HOST=127.0.0.1
+   DB_PORT=3306
+   DB_DATABASE=library_catalog
+   DB_USERNAME=root
+   DB_PASSWORD=
    ```
 
 ### 4. Generate Application Key (included)
